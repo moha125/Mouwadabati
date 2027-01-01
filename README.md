@@ -55,9 +55,9 @@
 
 | الصفحة الرئيسية | إدارة التلاميذ |
 | :---: | :---: |
-| ![الصفحة الرئيسية](screenshots/home.png) | ![إدارة التلاميذ](screenshots/students.png) |
+| ![الصفحة الرئيسية](screenshots/home.PNG) | ![إدارة التلاميذ](screenshots/students.PNG) |
 | **الأرشيف** | **الإحصائيات** |
-| ![الأرشيف](screenshots/archive.png) | ![الإحصائيات](screenshots/stats.png) |
+| ![الأرشيف](screenshots/archive.PNG) | ![الإحصائيات](screenshots/stats.PNG) |
 
 ## ⬇️ التحميل والتشغيل
 
