@@ -1,4 +1,4 @@
 version=1.3.2
 url=https://github.com/moha125/Mouwadabati/releases/download/v1.3.2/NoteAssiduite.exe
-sha256=dd9ae5fdf5b6576e72113165c2bdf2f4af49fb9b092c9edf1222a8b7a0b8d37c
+sha256=0ee65fe081e5e4d0b2aced7df69065e69601240ca2d1711b2e04dc2eed50fc99
 notes=إصدار تجريبي لاختبار التحديث
